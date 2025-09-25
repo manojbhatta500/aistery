@@ -24,7 +24,7 @@ bench set-redis-socketio-host redis://redis:6379
 sed -i '/redis/d' ./Procfile
 sed -i '/watch/d' ./Procfile
 
-bench get-app lms
+bench get-app https://github.com/manojbhatta500/aistery.git --branch test
 
 bench new-site lms.localhost \
 --force \

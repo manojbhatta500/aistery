@@ -8,7 +8,9 @@
 		<div class="flex items-center justify-between">
 			<div class="space-y-2">
 				<div class="text-xl font-bold">
-					{{ __('Hey') }}, {{ user.data?.full_name }} 👋
+					<!-- {{ __('Hey') }}, {{ user.data?.full_name }} 👋 -->
+					{{ __('Hey') }}, {{'ERIC'}} 👋
+
 				</div>
 				<div class="text-lg text-ink-gray-6">
 					{{ subtitle }}
