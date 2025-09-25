@@ -67,9 +67,14 @@
 			<div
 				class="leading-5 text-base w-full md:w-2/5 text-base text-center text-ink-gray-7"
 			>
-				{{
+				<!-- {{
 					__(
 						'There are no courses currently. Create your first course to get started!'
+					)
+				}} -->
+					{{
+					__(
+						'This is a test and lets see the test'
 					)
 				}}
 			</div>
